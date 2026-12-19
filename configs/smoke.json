@@ -1,0 +1,7 @@
+{
+  "tasks": ["libero_spatial_t0"],
+  "seeds": [0],
+  "modes": ["baseline", "fixed", "adaptive"],
+  "max_turns": 12,
+  "budget_s": 600
+}

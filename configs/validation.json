@@ -1,0 +1,5 @@
+{
+  "tasks": ["libero_spatial_t0", "libero_spatial_t1", "libero_goal_t0"],
+  "seeds": [12, 13, 14],
+  "modes": ["baseline", "fixed", "adaptive"]
+}
